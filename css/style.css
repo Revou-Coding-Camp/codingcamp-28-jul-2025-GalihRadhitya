@@ -1,0 +1,250 @@
+/* === Reset dan Font === */
+body {
+  margin: 0;
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+/* === Header dengan background gambar === */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  height: 80px;
+  background-image: url("../img/nav-bar-img.jpg"); /* Ganti sesuai nama file gambar lo */
+  background-size: cover;
+  background-position: center;
+}
+
+/* === Logo Style === */
+.logo {
+  height: 60px;
+}
+
+/* === Nav Button === */
+nav button {
+  margin-left: 10px;
+  padding: 8px 16px;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === Hero Section === */
+.hero {
+  background-image: url("../img/Hero\ Image.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  color: black;
+  text-align: center;
+  font-family: 'Lexend Deca', sans-serif;
+
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUpText 1s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeUpText {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* === Animasi Teks Hero === */
+#welcome-text {
+  font-size: 2rem;
+  color: #000;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-section {
+  padding: 40px;
+  background-color: #f5f5f5;
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+form#messageForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin: auto;
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form#messageForm label {
+  font-weight: bold;
+}
+
+form#messageForm input[type="text"],
+form#messageForm input[type="date"],
+form#messageForm textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+form#messageForm textarea {
+  resize: vertical;
+}
+
+form#messageForm button {
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form#messageForm button:hover {
+  background-color: #0056b3;
+}
+
+.kota-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+  margin: 30px auto;
+  max-width: 1000px;
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+.kota {
+  padding: 40px 25px;
+  border-radius: 15px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  width: 200px;
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 1);
+}
+
+.kota-section {
+  background-image: url('../img/nav-bar-img.jpg'); /* Ganti dengan nama file gambar lo */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px 20px;
+}
+
+/* Ganti path sesuai lokasi file lo */
+.kota-jakarta {
+  background-image: url('../img/Jakarta.jpg');
+}
+
+.kota-bandung {
+  background-image: url('../img/Bandung.jpg');
+}
+
+.kota-surabaya {
+  background-image: url('../img/Surabaya.jpg');
+}
+
+.form-section {
+  background-image: url('../img/Hero\ Image.jpg'); /* Ganti sesuai nama file gambar */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px 20px;
+}
+
+/* Biar form-nya transparan dan tetap enak dilihat */
+form {
+  background-color: rgba(255, 255, 255, 0.85); /* Putih transparan */
+  backdrop-filter: blur(4px); /* Blur halus */
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Biar output box juga nggak polos banget */
+.output-box {
+  margin-top: 30px;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  nav button {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+
+  .kota-list {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .kota {
+    width: 100%;
+  }
+
+  form, .output-box {
+    width: 100%;
+    padding: 15px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+button:hover,
+.kota:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <img src="img/download.png" alt="Logo" class="logo" />
+    <nav>
+      <button onclick="navigateTo('home')">Home</button>
+      <button onclick="navigateTo('profile')">Our Profile</button>
+      <button onclick="navigateTo('portfolio')">Portfolio</button>
+      <button onclick="navigateTo('message')">Message Us</button>
+
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+  <div class="hero-overlay">
+    <h2 id="welcome-text">Ini adalah website latihan pertama</h2>
+  </div>
+</section>
+
+
+  <section class="profile" id="profile" style="display:none; padding: 20px;">
+    <h2>Our Profile</h2>
+    <img src="https://via.placeholder.com/800x200" alt="photo banner">
+    <h3>About the Company</h3>
+    <p>Kami adalah perusahaan yang bergerak di bidang teknologi kreatif, fokus pada pengembangan solusi digital inovatif.</p>
+    <h3>Vision and Mission</h3>
+    <ul>
+      <li><strong>Vision:</strong> Menjadi perusahaan teknologi terdepan yang menginspirasi perubahan positif.</li>
+      <li><strong>Mission:</strong> Memberikan solusi digital yang efektif dan efisien untuk semua kalangan.</li>
+    </ul>
+  </section>
+
+<section class="kota-section">
+  <div class="kota-list">
+    <div class="kota kota-jakarta">Jakarta</div>
+    <div class="kota kota-bandung">Bandung</div>
+    <div class="kota kota-surabaya">Surabaya</div>
+  </div>
+</section>
+
+ <section id="message" class="message-section form-section">
+  <form id="messageForm">
+    <label for="nama">Nama:</label>
+    <input type="text" id="nama" required />
+
+    <label for="tanggal">Tanggal Lahir:</label>
+    <input type="date" id="tanggal" required />
+
+    <label>Jenis Kelamin:</label>
+    <div style="display: flex; gap: 10px;">
+      <label><input type="radio" name="gender" value="Laki-Laki" required /> Laki-Laki</label>
+      <label><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+    </div>
+
+    <label for="pesan">Pesan:</label>
+    <textarea id="pesan" rows="4" required></textarea>
+
+    <button type="submit">Kirim</button>
+  </form>
+
+  <div class="output-box" id="output">
+    <!-- Output akan muncul di sini -->
+  </div>
+</section>
+
+<!-- Section Portfolio -->
+<section id="portfolio" style="padding: 20px;">
+  <h2>Portfolio</h2>
+  <p>Ini adalah portofolio kami, berisi proyek-proyek unggulan yang telah kami kerjakan.</p>
+</section>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
