@@ -1,6 +1,6 @@
 // Tampilkan nama di welcome section
 const welcomeText = document.getElementById("welcome-text");
-const userName = "Galih Radhitya"; // Bisa ganti ini sesuai nama user
+const userName = "Galih Radhitya"; 
 welcomeText.textContent = `Hi ${userName}, Welcome To Website`;
 
 function navigateTo(sectionId) {
